@@ -1,0 +1,65 @@
+{
+  "event": {
+    "artist": "Olivia Dean",
+    "tour": "The Art of Loving Live",
+    "support": "Baby Rose",
+    "venue": "Madison Square Garden",
+    "city": "New York, NY",
+    "date_local": "2026-08-14",
+    "doors_local": "20:00",
+    "timezone": "America/New_York"
+  },
+
+  "alert": {
+    "threshold_usd": 150,
+    "comment": "DM immediately if any all-in listing for the 8/14 event is under this."
+  },
+
+  "digest_times_local": ["09:00", "13:00", "21:00"],
+  "slack_dm_user_id": "U0B3F69TJ7L",
+
+  "resale_sources": [
+    {
+      "name": "StubHub",
+      "url": "https://www.stubhub.com/olivia-dean-new-york-tickets-8-14-2026/event/159871321"
+    },
+    {
+      "name": "SeatGeek",
+      "url": "https://seatgeek.com/olivia-dean-tickets/new-york-new-york-madison-square-garden-2026-08-14-8-pm/concert/17906870"
+    },
+    {
+      "name": "Vivid Seats",
+      "url": "https://www.vividseats.com/olivia-dean-tickets-new-york-madison-square-garden-8-14-2026--concerts-pop/production/6299809"
+    },
+    {
+      "name": "TickPick",
+      "url": "https://www.tickpick.com/buy-olivia-dean-tickets-madison-square-garden-8-14-26-8pm/7561737/"
+    },
+    {
+      "name": "Gametime",
+      "url": "https://gametime.co/concert/olivia-dean-tickets/8-14-2026-new-york-ny-madison-square-garden/events/69175ca2f2dfb3a78867f504"
+    }
+  ],
+
+  "must_not_count": {
+    "comment": "Olivia Dean plays MSG more than once in Aug 2026, and every marketplace lists parking separately. These are the exact decoys to reject - a $30 'ticket' is always a parking pass.",
+    "other_dates": [
+      "https://www.vividseats.com/olivia-dean-tickets-new-york-madison-square-garden-8-15-2026--concerts-pop/production/6314520",
+      "https://www.vividseats.com/olivia-dean-tickets-new-york-madison-square-garden-8-18-2026--concerts-pop/production/6316959",
+      "https://seatgeek.com/olivia-dean-tickets/new-york-new-york-madison-square-garden-2026-08-18-8-pm/concert/17917395"
+    ],
+    "parking_only": [
+      "https://www.stubhub.com/parking-passes-only-olivia-dean-new-york-tickets-8-14-2026/event/159871327/",
+      "https://www.vividseats.com/olivia-dean-parking-tickets-new-york-madison-square-garden-parking-8-14-2026/production/6299810"
+    ]
+  },
+
+  "baseline_observed_2026-08-06": {
+    "comment": "First reading, for trend context. Get-in prices, before fees unless noted.",
+    "lowest_get_in_usd": 309,
+    "lowest_get_in_source": "TickPick",
+    "range_seen_usd": [281, 348],
+    "average_usd": 1187,
+    "average_source": "Vivid Seats"
+  }
+}
